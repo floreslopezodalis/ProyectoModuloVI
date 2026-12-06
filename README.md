@@ -1,2 +1,2 @@
 # ProyectoModuloVI
-Proyecto  Original  Profesor
+El proyecto Terminal Quant Institucional, plataforma de análisis técnico y backtesting desarrollada con Python y Streamlit.
